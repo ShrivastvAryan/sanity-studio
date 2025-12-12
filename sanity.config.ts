@@ -5,9 +5,9 @@ import {schemaTypes} from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
-  title: 'ara-blog',
+  title: 'arabazaar-blog',
 
-  projectId: 'foytijog',
+  projectId: 'mpv2jck6',
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
